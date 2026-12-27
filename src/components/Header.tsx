@@ -5,11 +5,9 @@ import ThememToggle from "./ThememToggle";
 import Logo from "./Logo";
 import Nav from "./Nav";
 import MobileNav from "./MobileNav";
-import { usePathname } from "next/navigation";
 
 const Header = () => {
   const [header, setHeader] = useState(false);
-  const pathname = usePathname();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -27,9 +25,9 @@ const Header = () => {
     <header
       className={`${
         header
-          ? "py-4 bg-white shadow-lg dark:bg-accent"
-          : "py-6 dark:bg-transparent"
-      } sticky top-0 z-30 transition-all ${pathname === "/" && "bg-[#fef9f5]"}`}
+          ? "py-4 bg-background/90 shadow-lg backdrop-blur"
+          : "py-6 bg-background/60 backdrop-blur"
+      } sticky top-0 z-30 transition-all`}
     >
       <div className="container mx-auto ">
         <div className="flex justify-between items-center">

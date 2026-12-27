@@ -1,5 +1,5 @@
-import InstagramUnfollowChecker from "@/components/ig/instagram-unfollow-checker"
+import { redirect } from "next/navigation";
 
 export default function Page() {
-  return <InstagramUnfollowChecker />
+  redirect("/");
 }
