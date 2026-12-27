@@ -11,10 +11,11 @@ interface NavProps {
 }
 
 const links = [
-  { path: "/", name: "home" },
-  { path: "/projects", name: "my projects" },
-  { path: "/contact", name: "contact" },
-  { path: "/instagram", name: "Instragram" },
+  { path: "/#sobre", name: "Sobre" },
+  { path: "/#projetos", name: "Projetos" },
+  { path: "/#trajetoria", name: "Trajetória" },
+  { path: "/#competencias", name: "Competências" },
+  { path: "/#contato", name: "Contato" },
 ];
 
 const Nav = ({ containerStyles, linkStyles, underlineStyles }: NavProps) => {
@@ -25,7 +26,7 @@ const Nav = ({ containerStyles, linkStyles, underlineStyles }: NavProps) => {
         <Link
           key={index}
           href={link.path}
-          className={`capitalize ${linkStyles}`}
+          className={`${linkStyles}`}
         >
           {link.path === path && (
             <motion.span
